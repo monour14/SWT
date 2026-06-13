@@ -1,0 +1,28 @@
+name: Cypress E2E Tests - BDD & POM
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+
+jobs:
+  cypress-run:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 18
+
+      - name: Install Dependencies
+        run: npm ci
+
+      - name: Run Cypress BDD Tests
+        uses: cypress-io/github-action@v6
+        with:
+          browser: chrome
+          # This action automatically runs `npx cypress run`

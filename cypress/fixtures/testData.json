@@ -1,0 +1,29 @@
+{
+  "urls": {
+    "base": "https://practicesoftwaretesting.com",
+    "login": "/auth/login",
+    "contact": "/contact",
+    "checkout": "/checkout"
+  },
+  "search": {
+    "validItem": "Pliers",
+    "invalidItem": "Unicorn"
+  },
+  "users": {
+    "validUser": {
+      "email": "customer@practicesoftwaretesting.com",
+      "password": "welcome01"
+    },
+    "invalidUser": {
+      "email": "wrong@test.com",
+      "password": "wrongpassword"
+    }
+  },
+  "contact": {
+    "firstName": "Test",
+    "lastName": "User",
+    "email": "test@practicesoftwaretesting.com",
+    "subject": "Warranty",
+    "message": "I need help with my recent order regarding warranty."
+  }
+}
